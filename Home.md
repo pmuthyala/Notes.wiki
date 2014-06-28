@@ -2,3 +2,6 @@ http://www.javaworld.com/article/2077260/learn-java/the-basics-of-java-class-loa
 
 Proxy-Java
 http://java.dzone.com/articles/power-proxies-java
+http://subinks-java-j2ee-rendezvous.blogspot.com/
+
+
