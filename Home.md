@@ -8,5 +8,13 @@ JWS
 http://www.ibm.com/developerworks/views/java/libraryview.jsp?search_by=java+web+services:
 
 Aspects: http://stackoverflow.com/questions/13162582/how-to-configure-aspectj-with-load-time-weaving-without-interface
+http://www.jayway.com/2009/12/15/load-time-weaving-spring-and-maven/
+http://www.jayway.com/2009/12/15/load-time-weaving-spring-and-maven/
+http://docs.spring.io/spring/docs/3.0.0.M4/reference/html/ch07s08.html
+http://www.journaldev.com/2583/spring-aop-example-tutorial-aspect-advice-pointcut-joinpoint-annotations-xml-configuration
+http://www.eclipse.org/aspectj/doc/next/devguide/ltw-configuration.html#configuring-load-time-weaving-with-aopxml-files
+http://stackoverflow.com/questions/17186122/load-time-weaving-with-aspectj-in-the-spring-framework-private-methods?rq=1
+http://stackoverflow.com/questions/4402009/aspectj-and-catching-private-or-inner-methods
+
 
 
