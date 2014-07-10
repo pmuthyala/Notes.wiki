@@ -7,4 +7,6 @@ http://subinks-java-j2ee-rendezvous.blogspot.com/
 JWS
 http://www.ibm.com/developerworks/views/java/libraryview.jsp?search_by=java+web+services:
 
+Aspects: http://stackoverflow.com/questions/13162582/how-to-configure-aspectj-with-load-time-weaving-without-interface
+
 
