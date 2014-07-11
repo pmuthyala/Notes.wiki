@@ -4,6 +4,8 @@ Proxy-Java
 http://java.dzone.com/articles/power-proxies-java
 http://subinks-java-j2ee-rendezvous.blogspot.com/
 
+JEE: http://en.wikipedia.org/wiki/Java_Platform,_Enterprise_Edition
+
 JWS
 http://www.ibm.com/developerworks/views/java/libraryview.jsp?search_by=java+web+services:
 
