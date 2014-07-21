@@ -1,3 +1,5 @@
+Functional: http://benalman.com/news/2012/09/partial-application-in-javascript/#manually-specifying-function-arity
+
 NPMJS: https://www.npmjs.org/package/functional-javascript-workshop 
 
 Angular: https://docs.angularjs.org/tutorial
