@@ -1,3 +1,6 @@
+Closure: http://skilldrick.co.uk/2010/11/a-brief-introduction-to-closures/
+http://skilldrick.co.uk/2011/04/closures-explained-with-javascript/
+
 Functional: http://benalman.com/news/2012/09/partial-application-in-javascript/#manually-specifying-function-arity
 
 NPMJS: https://www.npmjs.org/package/functional-javascript-workshop 
