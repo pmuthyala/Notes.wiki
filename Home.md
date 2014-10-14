@@ -1,3 +1,5 @@
+IOT: http://iot.eclipse.org/java/tutorial/
+
 Survey: http://webaim.org/projects/screenreadersurvey5/
 
 https://developer.salesforce.com/blogs/developer-relations/2014/07/building-single-page-app-angularjs-salesforce-rest-api.html?d=70130000000llMA&elq_mid=6929&elq_cid=3118101
