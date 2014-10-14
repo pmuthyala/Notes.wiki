@@ -1,4 +1,9 @@
+Current: http://en.wikipedia.org/wiki/Portal:Current_events
+
 IOT: http://iot.eclipse.org/java/tutorial/
+http://linuxgizmos.com/
+https://www.eclipse.org/smarthome/
+http://eclipse.github.io/kura/doc/kura-setup.html
 
 Survey: http://webaim.org/projects/screenreadersurvey5/
 
