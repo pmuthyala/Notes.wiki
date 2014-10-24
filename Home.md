@@ -1,3 +1,5 @@
+IndianPolitics: https://openstandard.mozilla.org/rooting-out-the-rogues-of-indian-politics/
+
 JavaScript and MemoryLeaks: https://www.meteor.com/blog/2013/08/13/an-interesting-kind-of-javascript-memory-leak
 
 http://www.ibm.com/developerworks/library/wa-memleak/
