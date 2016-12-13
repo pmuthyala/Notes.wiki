@@ -1,6 +1,20 @@
 InterviewPrep:
 https://www.javacodegeeks.com/2015/11/top-20-core-java-interview-questions-and-answers-from-investment-banks.html
 
+https://javainterviewsquestions.wordpress.com/
+
+https://javarevisited.wordpress.com/2011/08/14/top-15-java-threading-interview-questions-asked-in-investment-banks/
+
+http://javadecodedquestions.blogspot.com/2012/03/java-interview-with-investment-bank-4.html
+
+http://javarevisited.blogspot.com/2011/07/java-multi-threading-interview.html
+
+http://crackingjavainterviews.blogspot.com/2013/04/top-interview-questions-for-investment.html
+
+http://javarevisited.blogspot.com/2013/02/concurrenthashmap-in-java-example-tutorial-working.html
+
+
+
 
 
 https://developer.yahoo.com/performance/rules.html
