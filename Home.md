@@ -1,6 +1,15 @@
 InterviewPrep:
 https://www.javacodegeeks.com/2015/11/top-20-core-java-interview-questions-and-answers-from-investment-banks.html
 
+https://www.javacodegeeks.com/2014/11/executorservice-10-tips-and-tricks.html
+http://www.journaldev.com/2389/java-8-features-with-examples
+http://www.journaldev.com/378/java-util-concurrentmodificationexception
+http://www.journaldev.com/1650/java-futuretask-example-program
+http://www.journaldev.com/1090/java-callable-future-example
+http://www.journaldev.com/1076/java-threadlocal-example
+http://www.journaldev.com/1162/java-multithreading-concurrency-interview-questions-answers
+http://www.concretepage.com/interview/java-interview/interview-questions-core-java-executor-framework
+
 https://javainterviewsquestions.wordpress.com/
 
 https://javarevisited.wordpress.com/2011/08/14/top-15-java-threading-interview-questions-asked-in-investment-banks/
