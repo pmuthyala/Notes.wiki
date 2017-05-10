@@ -1,3 +1,10 @@
+SQL:
+https://www.slideshare.net/billkarwin/sql-outer-joins-for-fun-and-profit
+
+https://ocw.mit.edu/courses/urban-studies-and-planning/11-521-spatial-database-management-and-advanced-geographic-information-systems-spring-2003/lecture-notes/lect4.pdf
+
+
+
 InterviewPrep:
 https://www.javacodegeeks.com/2015/11/top-20-core-java-interview-questions-and-answers-from-investment-banks.html
 
