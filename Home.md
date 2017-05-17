@@ -3,6 +3,8 @@ https://www.slideshare.net/billkarwin/sql-outer-joins-for-fun-and-profit
 
 https://ocw.mit.edu/courses/urban-studies-and-planning/11-521-spatial-database-management-and-advanced-geographic-information-systems-spring-2003/lecture-notes/lect4.pdf
 
+https://www.toptal.com/sql/interview-questions
+
 
 
 InterviewPrep:
