@@ -5,6 +5,8 @@ https://ocw.mit.edu/courses/urban-studies-and-planning/11-521-spatial-database-m
 
 https://www.toptal.com/sql/interview-questions
 
+https://www.w3schools.com/sql/default.asp
+
 
 
 InterviewPrep:
