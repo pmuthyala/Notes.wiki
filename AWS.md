@@ -1,2 +1,2 @@
 1. IAM is not associated to a region, because when users, groups, roles are created they belong to all available in global irrespective of region.
-2. 
+2. Billing Alerts and Billing Alarms.
