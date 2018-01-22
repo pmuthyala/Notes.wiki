@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/5031614/the-jpa-hashcode-equals-dilemma#18776798
