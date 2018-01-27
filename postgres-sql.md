@@ -1,3 +1,5 @@
+https://stackoverflow.com/questions/26441873/starting-postgresql-and-pgadmin-in-windows-without-installation
+
 to start postgres sql database from zip file download and unzip in program files:
 
 initdb.exe -D C:\Users\costco\pgdata -U postgres -W -E UTF8 -A md5
