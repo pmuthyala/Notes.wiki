@@ -28,3 +28,5 @@ To shutdown Postgres, run:
 pg_ctl -D c:\Users\Arthur\pgdata stop
 psql.exe (the command line client) is located in the bin directory. Starting with Postgres 9.6 the pgAdmin executable pgAdmin4.exe is located in the sub-directory "pgAdmin 4\bin".
 
+
+Then to get postgres.sql prompt use psql.exe
