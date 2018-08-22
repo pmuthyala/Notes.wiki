@@ -3,3 +3,4 @@
 3. You can easily customize the network config for your AWS VPC. By creating public facing subnet for your webservers that has access to the internet, and place your backend systems such as databases or application servers in a private facing subnets with no internet access. You can leverage multiple levels of security, including security groups and network access control lists,to help control access to Amazon EC2 instances in each subnet.
 
 4.You can create Hardware VPN connection between corporate datacenter and VPC and leverage AWS cloud as an extension of your corporate datacenter.
+5. Soft limit of 5 VPC's but can have more than 5 VPC's in a region
