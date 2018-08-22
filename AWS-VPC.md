@@ -12,3 +12,4 @@
 
 8. Internet Gateways are highly available, if it is out in one AZ does not bring down other AZ's.
 
+9. Security Groups can span multiple AZ's
