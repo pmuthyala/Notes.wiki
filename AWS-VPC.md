@@ -1,4 +1,4 @@
 1. VPC - Virtual data center in the cloud
 2. AWS VPC lets you provision a logical isolated section of AWS cloud where you can launch AWS resources in a virtual network that you define. You have complete control over your virtual networking environment, including selection of your own IP address range, creation of subnets, and configure of route table and network gateways.
 3. You can easily customize the network config for your AWS VPC. By creating public facing subnet for your webservers that has access to the internet, and place your backend systems such as databases or application servers in a private facing subnets with no internet access. You can leverage multiple levels of security, including security groups and network access control lists,to help control access to Amazon EC2 instances in each subnet.
-4.
+4.You can create Hardware VPN connection between corporate datacenter and VPC and leverage AWS cloud as an extension of your corporate datacenter.
