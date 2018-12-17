@@ -1,0 +1,2 @@
+1. Elastic Beanstalk (EB) - Simply upload application (WAR file), EB will handle deployment details, like capacity, load balancing, auto scaling and application health monitoring. Supports Java,.NET,PHP,Node,Python,Ruby,Go and Docker.
+2. 
