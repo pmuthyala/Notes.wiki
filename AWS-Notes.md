@@ -1,2 +1,3 @@
 1. Elastic Beanstalk (EB) - Simply upload application (WAR file), EB will handle deployment details, like capacity, load balancing, auto scaling and application health monitoring. Supports Java,.NET,PHP,Node,Python,Ruby,Go and Docker.
-2. 
+2. AWS Fargate: Compute Engine for deploying and managing containers enables you to focus on your application, which frees you from having to manage any of the underlying infrastructure. You no longer have to provision,configure and scale clusters of VMs to run containers.
+3. AWS Outposts: Fully managed and configurable compute and storage racks built with AWS-designed hardware that you can use to operate a seamless hybrid cloud. Extends native AWS to virtually any customer data center, colocation space or on-premise
