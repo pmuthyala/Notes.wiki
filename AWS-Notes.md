@@ -3,3 +3,6 @@
 3. AWS Outposts: Fully managed and configurable compute and storage racks built with AWS-designed hardware that you can use to operate a seamless hybrid cloud. Extends native AWS to virtually any customer data center, colocation space or on-premise
 4. AWS Athena: Interactive Query service to analyze data in S3 using SQL. Athena is serverless, no infrastructure to setup/manage. Supports unstructured data formates like CSV,TSV,JSON,Text. Athena uses Apache Hive DDL to define tables. Aws Glue to integrate with ETL. You can query data that is encrypted using SSE/KMS/Client-Side Encryption. Low cost.
 5. AWS Inspector: Automated Security assessment service that helps you test the network accessibility of your EC2 instances and security state of applications running on instances. Allows to automate security vulnerabilities assessement throughout your development and deployment pipeline. Analyzes network configuration. No Performance Impact. Checks for HIPPA,SOC,and other Compliances.
+6. CloudHSM: Provides secure cryptographic key storage to customers by making hardware security modules available in Cloud.
+Integrates with Redshift and RDS. Other use cases like EBS and S3 encryption and key can be handled by writing custom applications and integrating with CloudHSM.
+7.
