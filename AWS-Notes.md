@@ -5,4 +5,4 @@
 5. AWS Inspector: Automated Security assessment service that helps you test the network accessibility of your EC2 instances and security state of applications running on instances. Allows to automate security vulnerabilities assessement throughout your development and deployment pipeline. Analyzes network configuration. No Performance Impact. Checks for HIPPA,SOC,and other Compliances.
 6. CloudHSM: Provides secure cryptographic key storage to customers by making hardware security modules available in Cloud.
 Integrates with Redshift and RDS. Other use cases like EBS and S3 encryption and key can be handled by writing custom applications and integrating with CloudHSM.
-7.
+7.Flow Logs: Can be created for network interfaces created by other AWS Services: like ELB, RDS, ElastiCache, Redshift and workspaces.
